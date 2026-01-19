@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Copy of Obras do Marino - Intermediação de Construção",
+  "description": "Uma plataforma de intermediação para serviços de construção civil, conectando clientes a profissionais qualificados com a segurança e curadoria do Marino.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
